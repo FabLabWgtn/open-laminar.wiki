@@ -20,6 +20,8 @@
 
       * https://www.jaycar.com.au/12-24vdc-20a-motor-speed-controller-kit/p/KC5502
 
+    * http://www.offroaders.com/technical/12-volt-wiring-tech-gauge-to-amps/
+
  * Details from one of the two blower fan units extracted from a car air conditioning/circulation system:
 
     * Zexel 12V 502610-1540 66320 / J G092C 61 140
