@@ -10,4 +10,4 @@
 
  * Details from one of the two blower fan units extracted from a car air conditioning/circulation system:
 
-    * Zexel 12V 502610 66320
+    * Zexel 12V 502610-1540 66320
